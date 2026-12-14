@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/geo-content-publisher。阅读 SKILL.md 后，用 geo-content-publisher 为这篇文章制定投放计划，并安排 A/B 轮投。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/geo-content-publisher.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：核心零依赖 · 可选依赖见 requirements.txt · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 GEO（生成式引擎优化）内容自动投放与效果回测。让你的内容被豆包、DeepSeek、GPT 等 AI 引擎「看见」并引用。
 
 ## 两种投放模式
