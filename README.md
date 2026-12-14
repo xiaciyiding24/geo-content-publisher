@@ -13,15 +13,29 @@
 ---
 
 <!-- quickstart:start -->
-## ⚡ 30 秒上手
+## ⚡ 30 秒上手 · 30-second quickstart
 
-1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+**1. 让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），直接说：
 
-   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/geo-content-publisher。阅读 SKILL.md 后，用 geo-content-publisher 为这篇文章制定投放计划，并安排 A/B 轮投。
+> 帮我安装这个 Skill：https://github.com/xiaciyiding24/geo-content-publisher。阅读 SKILL.md 后，用 geo-content-publisher 为这篇文章制定投放计划，并安排 A/B 轮投。
 
-2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/geo-content-publisher.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+**Let your Agent install it (English)**: send this repo URL to a `SKILL.md`-compatible Agent and say:
 
-**环境**：核心零依赖 · 可选依赖见 requirements.txt · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+> Install this skill: https://github.com/xiaciyiding24/geo-content-publisher. Read SKILL.md and help me with my first task.
+
+**2. 下载 ZIP / Download ZIP**
+
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/geo-content-publisher/releases/latest/download/geo-content-publisher.zip) [![All 21 Skills](https://img.shields.io/badge/All_21_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+
+解压后，把仓库根目录（`SKILL.md` 所在处）放进 Agent 的 Skills 目录；也可以从命令行安装：
+
+```bash
+git clone https://github.com/xiaciyiding24/geo-content-publisher.git
+```
+
+**English**: unzip the download and put the repository root (where `SKILL.md` lives) into your Agent’s skills directory, or run the git clone command above.
+
+**环境 / Requires**：zero-dependency core · optional extras in requirements.txt · [完整说明 / Docs ↓](#english) · [回到顶部 / Top ↑](#top)
 <!-- quickstart:end -->
 
 ---
