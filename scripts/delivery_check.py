@@ -38,6 +38,7 @@ SCRUB_EXTS = {".log", ".tmp", ".bak", ".jsonl", ".old", ".new"}
 CACHE_DIRS = {"__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache"}
 REGISTRY_NAMES = ("platforms.json", "ai_engines.json")
 SKIP_PARTS = {".git", ".venv", "venv", "node_modules", ".idea"}
+DOC_ASSET = "assets/cover.png"  # README 功能配图：唯一豁免的文档资产
 SKILL_MD_LIMIT = 450
 UPLOAD_BYTES_LIMIT = 3 * 1024 * 1024   # 技能上传路径上限
 SECRET_KEY_RE = re.compile(r"(api_key|apikey|token|password|secret|cookie)", re.I)
@@ -71,6 +72,8 @@ def scan_cleanliness(root: Path) -> list[str]:
         if not p.exists():
             continue
         rel = p.relative_to(root)
+        if p.is_file() and rel.as_posix() == DOC_ASSET:
+            continue
         if p.is_dir():
             if p.name in CACHE_DIRS and any(p.iterdir()):
                 bad.append(f"缓存目录（用 --clean 清除）: {rel}")

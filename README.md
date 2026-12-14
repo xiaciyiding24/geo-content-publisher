@@ -1,5 +1,17 @@
 # geo-content-publisher
 
+<a id="top"></a>
+
+![封面：GEO 内容 投放与回测 — GEO Content Publisher & Optimizer](assets/cover.png)
+
+> **中文** · 25 个内容平台智能选台，A/B 轮投、UTM 追踪、AI 引用探针与 KPI 闭环。
+>
+> **English** · GEO content publishing and back-testing: smart selection across 25 platforms, A/B rotation, UTM tracking, AI citation probes and a KPI feedback loop.
+
+**中文** · [English](#english)
+
+---
+
 GEO（生成式引擎优化）内容自动投放与效果回测。让你的内容被豆包、DeepSeek、GPT 等 AI 引擎「看见」并引用。
 
 ## 两种投放模式
@@ -37,3 +49,5 @@ MIT
 ## English
 
 **GEO (generative-engine optimization) content publishing & back-testing.** Publish finished articles or auto-generate GEO-optimized content packs and schedule them across 25 platforms (15 domestic + 10 international). Smart channel selection (engine coverage × product-type scoring), GEO content score gate (0-100), prime-time scheduling, parallel multi-platform publishing, A/B variant rotation and UTM tracking; target AI platforms (Doubao, DeepSeek, GPT, Qwen, Kimi, Perplexity...) auto-resolve to channels. Post-publish back-testing probes measure AI citations with strict failure-vs-not-mentioned separation, plus KPI closed-loop monitoring and Word/Excel/PPT reports. Playwright + official APIs + manual fallback; ad-law checks, anti-throttling pacing, fingerprint dedupe and robots/llms.txt hardening.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

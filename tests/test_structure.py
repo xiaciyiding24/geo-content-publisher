@@ -43,7 +43,8 @@ def test_no_pytest_cache():
 
 def test_no_binary_artifacts():
     leftovers = [p for p in ROOT.rglob("*")
-                 if p.is_file() and p.suffix.lower() in BINARY_EXTS]
+                 if p.is_file() and p.suffix.lower() in BINARY_EXTS
+                 and p.relative_to(ROOT).as_posix() != "assets/cover.png"]
     assert not leftovers, f"存在二进制产物（禁止上传）: {leftovers}"
 
 
