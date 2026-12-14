@@ -25,7 +25,9 @@
 
 **2. 下载 ZIP / Download ZIP**
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/geo-content-publisher/releases/latest/download/geo-content-publisher.zip) [![All 25 Skills](https://img.shields.io/badge/All_25_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/geo-content-publisher/releases/latest/download/geo-content-publisher.zip) [![All 29 Skills](https://img.shields.io/badge/All_29_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+
+⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/geo-content-publisher/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
 
 解压后，把仓库根目录（`SKILL.md` 所在处）放进 Agent 的 Skills 目录；也可以从命令行安装：
 
