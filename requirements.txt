@@ -1,0 +1,13 @@
+# 核心脚本零依赖（纯标准库）。以下为可选增强：
+
+# 浏览器自动化投放渠道（publisher.py --mode auto 的 playwright 平台需要）
+playwright>=1.44
+
+# 效果回测报告（effect_tracker.py report → Word/Excel/PPT 图文）
+python-docx>=1.1
+openpyxl>=3.1
+python-pptx>=0.6
+matplotlib>=3.7
+
+# 安装浏览器内核（命令行执行）：
+#   python -m playwright install chromium

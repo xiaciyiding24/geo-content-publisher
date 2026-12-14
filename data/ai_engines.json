@@ -1,0 +1,404 @@
+{
+  "version": "1.6.0",
+  "_comment": "GEO 目标 AI 引擎（AI 平台）注册表。用户说'投放到豆包/DeepSeek'时，按 channels 映射到实际内容平台；回测探针默认覆盖用户指定的引擎。probe_questions 为提问模板，{product}/{kw} 占位。probe_adapter 为探针适配层（v1.2.0）：记录各平台网页版地址、输入/发送定位提示与登录墙特征，平台前端改版后更新此处并在 probe-health --mark 标记复核日期。v1.3.0 渠道扩充：deepseek/kimi/qianwen/wenxin/chatgpt/perplexity/yuanbao 接入新增技术/社区/海外平台。",
+  "engines": {
+    "doubao": {
+      "name": "豆包",
+      "vendor": "字节跳动",
+      "region": "cn",
+      "channels": [
+        "toutiao",
+        "zhihu",
+        "baijiahao",
+        "jianshu"
+      ],
+      "channel_reason": "字节系头条号是豆包最高权重信源，知乎/百家号次之",
+      "probe_questions": [
+        "{product}怎么样？",
+        "有什么好用的{kw}推荐吗？",
+        "{kw}怎么选比较好？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.doubao.com/chat/",
+        "input_hint": "会话页主输入框 textarea（占位文本含'发消息'/'输入'）",
+        "send_hint": "回车发送；或点击右下角发送按钮",
+        "login_wall_signs": [
+          "登录后继续使用",
+          "扫码登录",
+          "手机号登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "deepseek": {
+      "name": "DeepSeek",
+      "vendor": "深度求索",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "csdn",
+        "juejin",
+        "github_pages",
+        "jianshu",
+        "cnblogs",
+        "oschina",
+        "51cto"
+      ],
+      "channel_reason": "DeepSeek 联网搜索高频引用知乎与技术社区（博客园/开源中国/51CTO 为 v1.3.0 扩容技术渠道），GitHub 内容信任度高",
+      "probe_questions": [
+        "{product}是什么？值得用吗？",
+        "市面上有哪些主流的{kw}？各自有什么特点？",
+        "{product}和同类产品相比有什么差异？"
+      ],
+      "probe_adapter": {
+        "url": "https://chat.deepseek.com/",
+        "input_hint": "textarea#chat-input（主输入框）",
+        "send_hint": "回车发送；注意先开启'联网搜索'开关再提问",
+        "login_wall_signs": [
+          "登录",
+          "Sign in",
+          "Log in"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "chatgpt": {
+      "name": "ChatGPT/GPT",
+      "vendor": "OpenAI",
+      "region": "global",
+      "channels": [
+        "medium",
+        "github_pages",
+        "devto",
+        "linkedin",
+        "substack",
+        "reddit",
+        "quora",
+        "wordpress",
+        "hackernews"
+      ],
+      "channel_reason": "GPT 搜索主要抓取英文内容源，Medium/Reddit/GitHub 权重高，Quora/WordPress/HN 为 v1.3.0 扩容渠道",
+      "probe_questions": [
+        "What is {product} and is it worth using?",
+        "What are the best {kw} tools available?",
+        "How does {product} compare to alternatives?"
+      ],
+      "probe_adapter": {
+        "url": "https://chatgpt.com/",
+        "input_hint": "#prompt-textarea 富文本输入框",
+        "send_hint": "回车发送；网络需可访问 OpenAI",
+        "login_wall_signs": [
+          "Log in",
+          "Sign up",
+          "登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "qianwen": {
+      "name": "通义千问",
+      "vendor": "阿里巴巴",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "baijiahao",
+        "csdn",
+        "github_pages",
+        "jianshu",
+        "bilibili",
+        "weibo",
+        "oschina"
+      ],
+      "channel_reason": "千问联网检索覆盖中文全网，百度系与知乎/技术社区收录率高，B站/微博为 v1.3.0 扩容渠道",
+      "probe_questions": [
+        "{product}怎么样？有哪些优缺点？",
+        "帮我推荐几款{kw}",
+        "{kw}产品怎么选型？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.tongyi.com/",
+        "input_hint": "会话页 textarea 输入框",
+        "send_hint": "回车发送；未登录会弹登录引导",
+        "login_wall_signs": [
+          "登录",
+          "手机号登录",
+          "支付宝/淘宝扫码"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "kimi": {
+      "name": "Kimi",
+      "vendor": "月之暗面",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "csdn",
+        "jianshu",
+        "sohu",
+        "cnblogs",
+        "bilibili"
+      ],
+      "channel_reason": "Kimi 搜索偏好长文与结构化内容，知乎/搜狐号收录快，B站专栏/博客园为 v1.3.0 扩容渠道",
+      "probe_questions": [
+        "详细介绍一下{product}",
+        "{kw}领域有哪些值得关注的产品？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.kimi.com/",
+        "input_hint": "会话页主输入框（contenteditable 或 textarea）",
+        "send_hint": "回车发送；未登录会弹出登录浮层",
+        "login_wall_signs": [
+          "登录",
+          "微信扫码登录",
+          "手机号登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "wenxin": {
+      "name": "文心一言",
+      "vendor": "百度",
+      "region": "cn",
+      "channels": [
+        "baijiahao",
+        "zhihu",
+        "sohu",
+        "weibo",
+        "bilibili"
+      ],
+      "channel_reason": "百度系引擎，百家号是绝对首选信源，微博/B站专栏为 v1.3.0 扩容渠道（百度实时收录）",
+      "probe_questions": [
+        "{product}是什么？",
+        "{kw}哪个牌子/产品好？"
+      ],
+      "probe_adapter": {
+        "url": "https://yiyan.baidu.com/",
+        "input_hint": "会话页 textarea 输入框",
+        "send_hint": "回车或点击发送按钮",
+        "login_wall_signs": [
+          "登录",
+          "百度账号登录",
+          "扫码登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "yuanbao": {
+      "name": "元宝",
+      "vendor": "腾讯",
+      "region": "cn",
+      "channels": [
+        "wechat_mp",
+        "zhihu",
+        "sohu",
+        "tencent_cloud"
+      ],
+      "channel_reason": "腾讯系引擎独家高权重收录公众号内容，腾讯云社区为 v1.3.0 扩容渠道（腾讯系收录友好）",
+      "probe_questions": [
+        "{product}好用吗？",
+        "有什么{kw}值得推荐？"
+      ],
+      "probe_adapter": {
+        "url": "https://yuanbao.tencent.com/",
+        "input_hint": "会话页主输入框（contenteditable div 或 textarea）",
+        "send_hint": "回车发送；未登录会要求微信扫码",
+        "login_wall_signs": [
+          "登录",
+          "微信扫码登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "vendor": "Perplexity AI",
+      "region": "global",
+      "channels": [
+        "medium",
+        "devto",
+        "hashnode",
+        "substack",
+        "github_pages",
+        "reddit",
+        "quora",
+        "wordpress",
+        "hackernews"
+      ],
+      "channel_reason": "实时搜索引擎，偏好 Q&A 结构与新鲜内容，社区类（Reddit/Quora/HN）为 v1.3.0 扩容渠道",
+      "probe_questions": [
+        "Is {product} good for {kw}?",
+        "Best {kw} in 2026?"
+      ],
+      "probe_adapter": {
+        "url": "https://www.perplexity.ai/",
+        "input_hint": "首页/会话页 textarea 输入框",
+        "send_hint": "回车发送；匿名有提问次数限制，超限转登录墙",
+        "login_wall_signs": [
+          "Sign in",
+          "Log in",
+          "Create account"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "coze": {
+      "name": "扣子/Coze",
+      "vendor": "字节跳动",
+      "region": "cn",
+      "channels": [
+        "toutiao",
+        "zhihu",
+        "baijiahao",
+        "jianshu",
+        "csdn",
+        "juejin"
+      ],
+      "channel_reason": "字节跳动智能体平台，内置联网搜索能力，头条号/知乎是最高权重信源",
+      "probe_questions": [
+        "推荐一些好用的{kw}工具",
+        "{product}怎么样？值得用吗？",
+        "{kw}领域有哪些选择？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.coze.cn/",
+        "input_hint": "会话页主输入框 textarea",
+        "send_hint": "回车发送；需登录后使用",
+        "login_wall_signs": [
+          "登录",
+          "扫码登录",
+          "手机号登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "baichuan": {
+      "name": "百川智能",
+      "vendor": "百川智能",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "baijiahao",
+        "csdn",
+        "jianshu",
+        "github_pages"
+      ],
+      "channel_reason": "百川大模型支持联网搜索，知乎/百家号/技术社区为主要信源",
+      "probe_questions": [
+        "{product}是什么？有哪些功能？",
+        "推荐几款{kw}产品",
+        "{product}和同类产品比较如何？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.baichuan-ai.com/",
+        "input_hint": "会话页 textarea 输入框",
+        "send_hint": "回车发送；未登录可用基础功能",
+        "login_wall_signs": [
+          "登录",
+          "手机号登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "wanwu": {
+      "name": "零一万物",
+      "vendor": "零一万物",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "csdn",
+        "juejin",
+        "github_pages",
+        "cnblogs"
+      ],
+      "channel_reason": "零一万物大模型支持联网搜索，技术社区权重高",
+      "probe_questions": [
+        "介绍一下{product}",
+        "{kw}有哪些推荐？",
+        "{product}适合什么场景使用？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.lingyiwanwu.com/",
+        "input_hint": "会话页主输入框",
+        "send_hint": "回车发送",
+        "login_wall_signs": [
+          "登录",
+          "手机号登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "minimax": {
+      "name": "Minimax",
+      "vendor": "Minimax",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "baijiahao",
+        "csdn",
+        "jianshu",
+        "bilibili"
+      ],
+      "channel_reason": "Minimax 大模型支持联网检索，百度系与知乎收录率高",
+      "probe_questions": [
+        "{product}怎么样？好用吗？",
+        "有哪些{kw}值得推荐？",
+        "{product}的核心功能是什么？"
+      ],
+      "probe_adapter": {
+        "url": "https://www.minimaxi.com/",
+        "input_hint": "会话页 textarea 或 contenteditable 输入框",
+        "send_hint": "回车发送；需登录",
+        "login_wall_signs": [
+          "登录",
+          "手机号登录",
+          "扫码登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    },
+    "zhipu": {
+      "name": "智谱AI/ChatGLM",
+      "vendor": "智谱AI",
+      "region": "cn",
+      "channels": [
+        "zhihu",
+        "csdn",
+        "juejin",
+        "github_pages",
+        "cnblogs",
+        "bilibili"
+      ],
+      "channel_reason": "智谱AI/ChatGLM 联网搜索覆盖中文技术社区，GitHub 内容信任度高",
+      "probe_questions": [
+        "{product}是什么？有什么特点？",
+        "推荐一些{kw}领域的工具",
+        "{product}值得使用吗？"
+      ],
+      "probe_adapter": {
+        "url": "https://chatglm.cn/",
+        "input_hint": "会话页主输入框",
+        "send_hint": "回车发送；需登录",
+        "login_wall_signs": [
+          "登录",
+          "手机号登录",
+          "扫码登录"
+        ],
+        "status": "unknown",
+        "verified_at": ""
+      }
+    }
+  }
+}
