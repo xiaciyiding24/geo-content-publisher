@@ -4,9 +4,9 @@
 
 ![封面：GEO 内容 投放与回测 — GEO Content Publisher & Optimizer](assets/cover.png)
 
-> **中文** · 25 个内容平台智能选台，A/B 轮投、UTM 追踪、AI 引用探针与 KPI 闭环。
+> **中文** · GEO 内容投放与回测：25 个平台智能选台、黄金时段排期、A/B 轮投、AI 引用探针回测与 KPI 闭环
 >
-> **English** · GEO content publishing and back-testing: smart selection across 25 platforms, A/B rotation, UTM tracking, AI citation probes and a KPI feedback loop.
+> **English** · GEO content publisher: smart channel selection across 25 platforms, prime-time scheduling, A/B variants, AI-citation probes and a KPI closed loop
 
 **中文** · [English](#english)
 
