@@ -74,7 +74,7 @@ data/         # 配置数据
 
 ## License
 
-MIT
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
 ## English
 
 **GEO (generative-engine optimization) content publishing & back-testing.** Publish finished articles or auto-generate GEO-optimized content packs and schedule them across 25 platforms (15 domestic + 10 international). Smart channel selection (engine coverage × product-type scoring), GEO content score gate (0-100), prime-time scheduling, parallel multi-platform publishing, A/B variant rotation and UTM tracking; target AI platforms (Doubao, DeepSeek, GPT, Qwen, Kimi, Perplexity...) auto-resolve to channels. Post-publish back-testing probes measure AI citations with strict failure-vs-not-mentioned separation, plus KPI closed-loop monitoring and Word/Excel/PPT reports. Playwright + official APIs + manual fallback; ad-law checks, anti-throttling pacing, fingerprint dedupe and robots/llms.txt hardening.
