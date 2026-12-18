@@ -24,6 +24,9 @@ description_en: >
   reports. Playwright + official API + manual fallback with ad-law checks, anti-bot pacing,
   fingerprint deduplication, and source-site robots/llms.txt/FAQ hardening.
 description: GEO（生成式引擎优化）内容自动投放与效果回测。支持两种模式：①用户提供文章标题/正文/链接，直接投放；②用户仅提供产品名称、网址或一句话，自动生成 GEO 优化内容包并定时投放。覆盖国内 15 + 海外 10 共 25 内容平台，内置智能选台（引擎覆盖×产品类型打分）、GEO 内容评分闸门（0-100）、黄金时段自动排期、多平台并行投放、变体 A/B 轮投与 UTM 链接追踪；可直接指定目标 AI 平台（豆包/DeepSeek/GPT/通义千问/Kimi/文心/元宝/Perplexity/扣子/百川/零一万物/Minimax/智谱AI），自动解析为对应投放渠道。投放后自动生成效果回测探针（次日/一周/一月/自定义），执行失败（登录拦截/JS 输入失败/网络不通）与真实未提及严格区分、不计入曝光率，支持探针适配健康度巡检、跨阶段来源流失对比与曝光缺口补投建议（boost），在对话框反馈曝光率与引用结果，并可一键生成 Word/Excel/PPT 图文报告保存到桌面。Playwright 浏览器自动化 + 官方 API（含 WordPress REST）+ 手动成品稿三级兜底，内置广告法检查、节奏防风控、指纹去重、源站 robots/llms.txt/FAQ 加固。v1.6.0 新增闭环：以战役为单位定义目标受众、投放场景与可衡量 KPI，精准度×覆盖率智能选台与场景提问矩阵，KPI 达成率监控与快照基线，受众×场景×引擎×阶段多维对比，优化建议落成可回写状态的行动台账，loop 一眼看清闭环下一步。触发词：GEO、生成式引擎优化、AI 搜索优化、内容投放、投放到知乎/百家号/Medium/小红书/Reddit、让豆包/DeepSeek/GPT/千问/扣子推荐、llms.txt、定时投放、黄金时段投放、内容分发、投放效果、效果回测、回测报告、补投建议、目标受众、投放场景、KPI、多维对比、优化建议、投放闭环。
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # GEO 内容自动投放与效果回测
