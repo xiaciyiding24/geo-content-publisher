@@ -8,6 +8,8 @@
 >
 > **English** · GEO content publisher: smart channel selection across 25 platforms, prime-time scheduling, A/B variants, AI-citation probes and a KPI closed loop
 
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/geo-content-publisher/releases/latest/download/geo-content-publisher.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+
 **中文** · [English](#english)
 
 ---
@@ -71,6 +73,13 @@ references/   # 平台渠道与方法论
 tests/        # 12 个测试用例
 data/         # 配置数据
 ```
+
+
+
+## 使用边界 / Usage boundaries
+
+- **中文**：请先阅读 `SKILL.md` 与仓库内的 `references/`；核验输入、来源、假设与输出，再用于实际决策。涉及外部发送、提交、付款、投资或隐私数据时，最终操作由用户确认。
+- **English**: Read `SKILL.md` and the repository references first. Verify inputs, sources, assumptions and outputs before acting. For external messages, submissions, payments, investments or private data, the user should make the final decision.
 
 ## License
 
