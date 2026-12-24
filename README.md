@@ -34,6 +34,9 @@
 解压后，把仓库根目录（`SKILL.md` 所在处）放进 Agent 的 Skills 目录；也可以从命令行安装：
 
 ```bash
+# 一条命令安装（推荐，自动识别 SKILL.md）/ one-command install via skills CLI
+npx skills@latest add xiaciyiding24/geo-content-publisher
+# 或者 / or clone the repo
 git clone https://github.com/xiaciyiding24/geo-content-publisher.git
 ```
 
